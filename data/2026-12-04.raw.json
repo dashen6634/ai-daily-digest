@@ -1,271 +1,271 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:18:47.675194+08:00",
+  "generated_at": "2026-12-04T18:54:14.712705+08:00",
   "counts": {
     "papers": 20,
     "projects": 0,
-    "news": 46
+    "news": 58
   },
   "items": {
     "papers": [
       {
         "category": "papers",
-        "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
-        "url": "https://huggingface.co/papers/2612.03183",
-        "normalized_url": "https://huggingface.co/papers/2612.03183",
-        "summary": "LLM pre-training commonly treats every token in a training sequence as an independent sample of the gradient. Under this assumption, gradient noise scales as 1/(BS) for batch size B and sequence length S, so B is halved whenever S is doubled. We show that this rule breaks down beyond a certain length, and that the point where it breaks down can be measured. Guided by a simple model of how gradient noise arises in next-token training, we split the noise into two parts: a per-token term that avera",
+        "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+        "url": "https://huggingface.co/papers/2612.04520",
+        "normalized_url": "https://huggingface.co/papers/2612.04520",
+        "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary m",
         "source": "HuggingFace Papers",
         "published": "2026-12-02T00:00:00.000Z",
         "importance_hint": 5,
         "metadata": {
-          "paper_id": "2612.03183"
+          "paper_id": "2612.04520"
         }
       },
       {
         "category": "papers",
-        "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-        "url": "https://huggingface.co/papers/2612.03329",
-        "normalized_url": "https://huggingface.co/papers/2612.03329",
-        "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and recent audits report issues in many of",
+        "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2611.40308",
+        "normalized_url": "https://huggingface.co/papers/2611.40308",
+        "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them. Our key insight is that visual dependence should be tested on the evidence each response actually uses rather ",
         "source": "HuggingFace Papers",
-        "published": "2026-12-02T00:00:00.000Z",
+        "published": "2026-12-03T00:00:00.000Z",
         "importance_hint": 5,
         "metadata": {
-          "paper_id": "2612.03329"
+          "paper_id": "2611.40308"
         }
       },
       {
         "category": "papers",
-        "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
-        "url": "https://huggingface.co/papers/2609.30719",
-        "normalized_url": "https://huggingface.co/papers/2609.30719",
-        "summary": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring directly inside Ethereum Virtual Machine (EVM) smart contracts: storing 100,000 FP32 neural weights on-chain demands ~250M SSTORE gas (or ~80M gas via bytecode storage), while Zero-Knowledge Machine Learning (ZK-ML) incurs 10--300 s off-chain proving latency and ~380k verification gas. We present Werracle v2.0, a constant-storage on-chain procedural decision kernel packed into a ",
+        "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+        "url": "https://huggingface.co/papers/2612.05462",
+        "normalized_url": "https://huggingface.co/papers/2612.05462",
+        "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known. We present a small regression dataset: twelve lab endpoints (nginx with OpenSSL 3.5) whose behaviour labels were confirmed by two capture parsers and, where possible, two client implementations across six recorded runs (1,764 handshakes). We scored four open-source scanners ",
         "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2609.30719"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Fast and Adaptive Visual Memory for Video and World Models",
-        "url": "https://huggingface.co/papers/2612.04174",
-        "normalized_url": "https://huggingface.co/papers/2612.04174",
-        "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails. We condition video models on this codec memory, which spans the whole history, in place of dense attention over every token of every ",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-02T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.04174"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-        "url": "https://huggingface.co/papers/2611.41874",
-        "normalized_url": "https://huggingface.co/papers/2611.41874",
-        "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA)",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-30T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2611.41874"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-        "url": "https://huggingface.co/papers/2612.04274",
-        "normalized_url": "https://huggingface.co/papers/2612.04274",
-        "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether ",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-02T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.04274"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
-        "url": "https://huggingface.co/papers/2611.33257",
-        "normalized_url": "https://huggingface.co/papers/2611.33257",
-        "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspective, the effectiveness of state learning depends not only on the update rule but also on how the k",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-30T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2611.33257"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "GovernRAG: Governance of Retrieval and Response Generation",
-        "url": "https://huggingface.co/papers/2612.02208",
-        "normalized_url": "https://huggingface.co/papers/2612.02208",
-        "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. Access-aware retrieval, document versioning, evidence tracking, grounding checks, and abstention address individual failure modes, but do not jointly preserve the scope of a human deployment approval as sources and their derived indexes change. GovernRAG introduces a governance layer with two contrac",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.02208"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-        "url": "https://huggingface.co/papers/2612.01612",
-        "normalized_url": "https://huggingface.co/papers/2612.01612",
-        "summary": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) distance and motion measurements. Their benefit depends on how accurately the model reports them, but altering or removing an input shows only that it is used, not that it is read. We ask whether VLMs report these measurements accurately and how representation, training, and degraded or missing inputs affect their reporting. We introduce READ (Replace, Erase, Anchor, Degrade), whi",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.01612"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
-        "url": "https://huggingface.co/papers/2611.36547",
-        "normalized_url": "https://huggingface.co/papers/2611.36547",
-        "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyond the 50% sparsity mark without significant accuracy degradation. Specifically, past this mark, models usually become task-specific or collapse in accuracy. In this paper, we show that this accuracy degradation is linked to their pruning objective being static, that is, independe",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-26T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2611.36547"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
-        "url": "https://huggingface.co/papers/2612.02878",
-        "normalized_url": "https://huggingface.co/papers/2612.02878",
-        "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging. We present Loop2Scenic, a self-refining agentic fra",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.02878"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-        "url": "https://huggingface.co/papers/2612.01618",
-        "normalized_url": "https://huggingface.co/papers/2612.01618",
-        "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer i",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.01618"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-        "url": "https://huggingface.co/papers/2612.02459",
-        "normalized_url": "https://huggingface.co/papers/2612.02459",
-        "summary": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities | |^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since | |^2 = tr(rho_Q rho_K). As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal",
-        "source": "HuggingFace Papers",
-        "published": "2026-10-30T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.02459"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
-        "url": "https://huggingface.co/papers/2612.00140",
-        "normalized_url": "https://huggingface.co/papers/2612.00140",
-        "summary": "Spatial world modeling requires collecting evidence across viewpoints and maintaining it in a persistent state for predictions at unobserved views. However, organizing and accessing such accumulated information over time remains a central challenge. In this study, we introduce the World Turing Machine (WTM), which addresses this through learned read-write computation over an Address-Content memory. This memory evolves with observations, while the learned read-write operations remain fixed at inf",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-30T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.00140"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
-        "url": "https://huggingface.co/papers/2612.04204",
-        "normalized_url": "https://huggingface.co/papers/2612.04204",
-        "summary": "The orientations of objects in a video are not independent: the surrounding scene and the other objects provide cues about an object's orientation, and the way it changes over time provides another. Current orientation foundation models use neither cue: they estimate each object from a crop and relate at most two of its views. We introduce CORO-V (Consistent ORientations of Objects in Video), a model for multi-object orientation estimation in video that exploits both cues. Given object boxes and",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-02T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.04204"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-        "url": "https://huggingface.co/papers/2611.39516",
-        "normalized_url": "https://huggingface.co/papers/2611.39516",
-        "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded alongside it. We introduce GameSWE, a benchmark of 150 repair and construction tasks built from open-source mods for 12 popular games across five programming languages. Each submission is compiled, loaded into the real game or it",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-29T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2611.39516"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
-        "url": "https://huggingface.co/papers/2612.02623",
-        "normalized_url": "https://huggingface.co/papers/2612.02623",
-        "summary": "Cross-view geo-localization (CVGL) matches a street-view query, typically a panorama, to a geo-tagged satellite reference image of the same location. Existing methods primarily address the severe viewpoint gap between the two modalities, but pay much less attention to appearance variation caused by weather and daylight. We model a CVGL image as x=Φ(z,v,a,ξ), where Φ is an image formation function and z denotes location-preserving content, v viewpoint, a appearance, and ξ residual nuisance. This ",
-        "source": "HuggingFace Papers",
-        "published": "2026-12-01T00:00:00.000Z",
-        "importance_hint": 5,
-        "metadata": {
-          "paper_id": "2612.02623"
-        }
-      },
-      {
-        "category": "papers",
-        "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
-        "url": "https://huggingface.co/papers/2611.37479",
-        "normalized_url": "https://huggingface.co/papers/2611.37479",
-        "summary": "Generating physically coherent videos from a first frame, a scene description, and an action instruction requires coordinating subject motion with scene geometry and visibility over time. Existing methods commonly use image-plane motion, trajectories, geometry, or rendered outputs as control conditions. Three-dimensional spatial information plays a crucial role in guiding physically plausible video generation, as it helps resolve the inherent ambiguity of 2D visual conditions by providing cues a",
-        "source": "HuggingFace Papers",
-        "published": "2026-11-27T00:00:00.000Z",
+        "published": "2026-12-03T00:00:00.000Z",
         "importance_hint": 4,
         "metadata": {
-          "paper_id": "2611.37479"
+          "paper_id": "2612.05462"
         }
       },
       {
         "category": "papers",
-        "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-        "url": "https://huggingface.co/papers/2612.02018",
-        "normalized_url": "https://huggingface.co/papers/2612.02018",
-        "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, ex",
+        "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+        "url": "https://huggingface.co/papers/2612.05855",
+        "normalized_url": "https://huggingface.co/papers/2612.05855",
+        "summary": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly challenges both capabilities. Using the PunctumOmni dataset, we also develop PunctumOmni models thr",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.05855"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+        "url": "https://huggingface.co/papers/2611.38866",
+        "normalized_url": "https://huggingface.co/papers/2611.38866",
+        "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model instead scores every answer in one forward pass and acts on the best one, but today's decision models for grounding choose among coarse options or need a round of questions for each finer level. We show that a VLM that w",
+        "source": "HuggingFace Papers",
+        "published": "2026-11-28T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2611.38866"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+        "url": "https://huggingface.co/papers/2612.06254",
+        "normalized_url": "https://huggingface.co/papers/2612.06254",
+        "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiment",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.06254"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+        "url": "https://huggingface.co/papers/2612.02323",
+        "normalized_url": "https://huggingface.co/papers/2612.02323",
+        "summary": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work instead leverages information from the entire unlabeled test set to improve predictive performance - this is known as transduction. However, existing zero-shot transductive approaches such as GTA-CLIP, ADAPT, and ZLaP were developed under the closed-set assumption",
         "source": "HuggingFace Papers",
         "published": "2026-12-01T00:00:00.000Z",
         "importance_hint": 5,
         "metadata": {
-          "paper_id": "2612.02018"
+          "paper_id": "2612.02323"
         }
       },
       {
         "category": "papers",
-        "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2612.03790",
-        "normalized_url": "https://huggingface.co/papers/2612.03790",
-        "summary": "Feed-forward 3D reconstruction models have made remarkable progress in recovering camera poses and dense geometry from unposed images. However, achieving fine-grained geometric consistency across views remains challenging because multi-view interactions predominantly operate on patch-level representations. We find that simply enlarging the same images by bicubic interpolation reduces depth errors near geometric boundaries, suggesting that patch-level attention underuses pixel-level cues already ",
+        "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+        "url": "https://huggingface.co/papers/2612.06090",
+        "normalized_url": "https://huggingface.co/papers/2612.06090",
+        "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.06090"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "url": "https://huggingface.co/papers/2612.03276",
+        "normalized_url": "https://huggingface.co/papers/2612.03276",
+        "summary": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution feedback to drive continual experience evolution. At its core is a Compositional Experience Graph that",
         "source": "HuggingFace Papers",
         "published": "2026-12-02T00:00:00.000Z",
         "importance_hint": 5,
         "metadata": {
-          "paper_id": "2612.03790"
+          "paper_id": "2612.03276"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+        "url": "https://huggingface.co/papers/2611.41408",
+        "normalized_url": "https://huggingface.co/papers/2611.41408",
+        "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped caption",
+        "source": "HuggingFace Papers",
+        "published": "2026-11-30T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2611.41408"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "ZoomLynx: Learning to Zoom In on What Matters",
+        "url": "https://huggingface.co/papers/2611.40816",
+        "normalized_url": "https://huggingface.co/papers/2611.40816",
+        "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing approaches compensate for localization errors through multi-round search, region refinement, and feedback verification, increasing inference cost. Effective visual reasoning therefore calls for a structured observation pr",
+        "source": "HuggingFace Papers",
+        "published": "2026-11-30T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2611.40816"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2611.40817",
+        "normalized_url": "https://huggingface.co/papers/2611.40817",
+        "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leav",
+        "source": "HuggingFace Papers",
+        "published": "2026-11-30T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2611.40817"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+        "url": "https://huggingface.co/papers/2612.02332",
+        "normalized_url": "https://huggingface.co/papers/2612.02332",
+        "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-01T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.02332"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+        "url": "https://huggingface.co/papers/2612.05501",
+        "normalized_url": "https://huggingface.co/papers/2612.05501",
+        "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We present Rad",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.05501"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+        "url": "https://huggingface.co/papers/2612.02329",
+        "normalized_url": "https://huggingface.co/papers/2612.02329",
+        "summary": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified phys",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.02329"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+        "url": "https://huggingface.co/papers/2612.05986",
+        "normalized_url": "https://huggingface.co/papers/2612.05986",
+        "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than do",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.05986"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+        "url": "https://huggingface.co/papers/2611.28177",
+        "normalized_url": "https://huggingface.co/papers/2611.28177",
+        "summary": "In NAVSIMv1, the standard benchmark for end-to-end driving, 89.6% of the test scenes lie within 4m of a training scene. We show that this geographic overlap inflates the reported scores. We propose a geographically disjoint split of NAVSIMv1 and an evaluation that compares models trained on either split on the same scenes, which neither has seen in training. All sensor-based models we test, DiffusionDrive, Latent TransFuser, and DrivoR, lose 3.4 to 6.1 PDMS points on these scenes, mainly by leav",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-01T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2611.28177"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+        "url": "https://huggingface.co/papers/2612.06310",
+        "normalized_url": "https://huggingface.co/papers/2612.06310",
+        "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.06310"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+        "url": "https://huggingface.co/papers/2612.06298",
+        "normalized_url": "https://huggingface.co/papers/2612.06298",
+        "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our know",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.06298"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+        "url": "https://huggingface.co/papers/2612.06137",
+        "normalized_url": "https://huggingface.co/papers/2612.06137",
+        "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-03T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.06137"
         }
       }
     ],
@@ -273,90 +273,194 @@
     "news": [
       {
         "category": "news",
-        "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-        "url": "https://www.qbitai.com/2026/12/514545.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514545.html",
-        "summary": "AI数据行业的游戏规则变了",
-        "source": "量子位",
-        "published": "2026-12-03T06:41:33+00:00",
+        "title": "机器人比量产，何小鹏想拿利润“超车”马斯克？",
+        "url": "https://www.36kr.com/p/4097710397380231",
+        "normalized_url": "https://www.36kr.com/p/4097710397380231",
+        "summary": "高调的副业。",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:42:09+00:00",
         "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
         }
       },
       {
         "category": "news",
-        "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-        "url": "https://www.qbitai.com/2026/12/514540.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514540.html",
-        "summary": "魏牌迈向全动力布局",
-        "source": "量子位",
-        "published": "2026-12-03T06:05:26+00:00",
+        "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+        "url": "https://www.36kr.com/p/4097519451112710",
+        "normalized_url": "https://www.36kr.com/p/4097519451112710",
+        "summary": "原来，好日子真的会过去",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:37:04+00:00",
         "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
         }
       },
       {
         "category": "news",
-        "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-        "url": "https://www.qbitai.com/2026/12/514531.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514531.html",
-        "summary": "跻身300B量级第一梯队",
-        "source": "量子位",
-        "published": "2026-12-03T04:59:37+00:00",
-        "importance_hint": 4,
-        "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
-        }
-      },
-      {
-        "category": "news",
-        "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-        "url": "https://www.qbitai.com/2026/12/514527.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514527.html",
-        "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-        "source": "量子位",
-        "published": "2026-12-03T02:25:05+00:00",
+        "title": "6片装吐司背后的数据账本：即时零售如何改写便利店的研发逻辑",
+        "url": "https://www.36kr.com/p/4097764574299140",
+        "normalized_url": "https://www.36kr.com/p/4097764574299140",
+        "summary": "从基础流量营销，走向深度商品共创。",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:22:49+00:00",
         "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
         }
       },
       {
         "category": "news",
-        "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-        "url": "https://www.qbitai.com/2026/12/514522.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514522.html",
-        "summary": "人类不在，AI先替老马小播（ber）一会儿～",
-        "source": "量子位",
-        "published": "2026-12-02T13:14:04+00:00",
+        "title": "碳硅道统案例库Air Canada案：自动化系统的规则失守与校验启示",
+        "url": "https://www.36kr.com/p/4097758816568578",
+        "normalized_url": "https://www.36kr.com/p/4097758816568578",
+        "summary": "机器人可以解读政策、整理申请条件、推送办理入口，但绝不可以在没有正式政策依据的前提下，随意生成关乎用户权益的承诺。",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:21:50+00:00",
         "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
         }
       },
       {
         "category": "news",
-        "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-        "url": "https://www.qbitai.com/2026/12/514512.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514512.html",
-        "summary": "一次性看懂中国人工智能的全貌",
-        "source": "量子位",
-        "published": "2026-12-02T09:03:48+00:00",
+        "title": "公测的《星布谷地》，藏着米哈游做一款成一款的秘密",
+        "url": "https://www.36kr.com/p/4097746027037956",
+        "normalized_url": "https://www.36kr.com/p/4097746027037956",
+        "summary": "米哈游又双叒叕出手了。",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:17:40+00:00",
         "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.qbitai.com/rss"
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
         }
       },
       {
         "category": "news",
-        "title": "啥？连影视飓风也开始做benchmark了？",
-        "url": "https://www.qbitai.com/2026/12/514496.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514496.html",
+        "title": "圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会",
+        "url": "https://www.36kr.com/p/4097733899912192",
+        "normalized_url": "https://www.36kr.com/p/4097733899912192",
+        "summary": "具身智能文商旅分会场各界共探落地与未来",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:17:06+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "日推里塞满AI音乐，冒犯了谁的听歌自由？",
+        "url": "https://www.36kr.com/p/4097704433632517",
+        "normalized_url": "https://www.36kr.com/p/4097704433632517",
+        "summary": "想出圈，还得靠“人味”",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:11:47+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "陶哲轩国会演讲预警，当AI解开黎曼猜想，人类最后只剩这两个字",
+        "url": "https://www.36kr.com/p/4097710604322051",
+        "normalized_url": "https://www.36kr.com/p/4097710604322051",
+        "summary": "陶哲轩国会演讲预警！当AI解开黎曼猜想，人类最后只剩这两个字",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:08:50+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "有了AI之后，你过得更好了吗？",
+        "url": "https://www.36kr.com/p/4097722991150344",
+        "normalized_url": "https://www.36kr.com/p/4097722991150344",
+        "summary": "这里是2000多名AI用户的真实感受。",
+        "source": "36Kr AI",
+        "published": "2026-12-04T10:03:57+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "战略盲视：气候变化冲击下的情景规划",
+        "url": "https://www.36kr.com/p/4097713827846025",
+        "normalized_url": "https://www.36kr.com/p/4097713827846025",
+        "summary": "企业情景规划需纳入生态系统性崩溃等非连续性未来",
+        "source": "36Kr AI",
+        "published": "2026-12-04T09:50:42+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+        "url": "https://www.qbitai.com/2026/12/515018.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/515018.html",
         "summary": "",
         "source": "量子位",
-        "published": "2026-12-02T06:44:06+00:00",
+        "published": "2026-12-04T06:37:47+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+        "url": "https://www.qbitai.com/2026/12/514978.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514978.html",
+        "summary": "全组共用一个AI同事，超丝滑！",
+        "source": "量子位",
+        "published": "2026-12-04T06:30:35+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+        "url": "https://www.qbitai.com/2026/12/514970.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514970.html",
+        "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+        "source": "量子位",
+        "published": "2026-12-04T06:29:50+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+        "url": "https://www.qbitai.com/2026/12/514935.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514935.html",
+        "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+        "source": "量子位",
+        "published": "2026-12-04T06:24:02+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+        "url": "https://www.qbitai.com/2026/12/514932.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514932.html",
+        "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+        "source": "量子位",
+        "published": "2026-12-04T06:17:48+00:00",
         "importance_hint": 4,
         "metadata": {
           "feed_url": "https://www.qbitai.com/rss"
@@ -364,12 +468,12 @@
       },
       {
         "category": "news",
-        "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-        "url": "https://www.qbitai.com/2026/12/514476.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514476.html",
-        "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+        "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "url": "https://www.qbitai.com/2026/12/514926.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514926.html",
+        "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
         "source": "量子位",
-        "published": "2026-12-02T06:36:55+00:00",
+        "published": "2026-12-04T03:57:24+00:00",
         "importance_hint": 4,
         "metadata": {
           "feed_url": "https://www.qbitai.com/rss"
@@ -377,12 +481,12 @@
       },
       {
         "category": "news",
-        "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "url": "https://www.qbitai.com/2026/12/514404.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514404.html",
-        "summary": "万亿参数，2200 Token/s",
+        "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+        "url": "https://www.qbitai.com/2026/12/514914.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514914.html",
+        "summary": "许华哲创业最新交卷",
         "source": "量子位",
-        "published": "2026-12-02T06:22:10+00:00",
+        "published": "2026-12-04T03:23:36+00:00",
         "importance_hint": 4,
         "metadata": {
           "feed_url": "https://www.qbitai.com/rss"
@@ -390,13 +494,39 @@
       },
       {
         "category": "news",
-        "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-        "url": "https://www.qbitai.com/2026/12/514400.html",
-        "normalized_url": "https://www.qbitai.com/2026/12/514400.html",
-        "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+        "url": "https://www.qbitai.com/2026/12/514888.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514888.html",
+        "summary": "让认知与“感知行动”高效协作",
         "source": "量子位",
-        "published": "2026-12-02T06:04:44+00:00",
+        "published": "2026-12-04T01:39:44+00:00",
         "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+        "url": "https://www.qbitai.com/2026/12/514860.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514860.html",
+        "summary": "",
+        "source": "量子位",
+        "published": "2026-12-03T13:41:53+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+        "url": "https://www.qbitai.com/2026/12/514845.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/514845.html",
+        "summary": "奇点真的存在",
+        "source": "量子位",
+        "published": "2026-12-03T13:39:44+00:00",
+        "importance_hint": 3,
         "metadata": {
           "feed_url": "https://www.qbitai.com/rss"
         }
@@ -412,6 +542,45 @@
         "importance_hint": 4,
         "metadata": {
           "feed_url": "https://rsshub.rssforever.com/sspai/tag/AI"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "normalized_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-04T00:35:52+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "normalized_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+        "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-04T00:14:12+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "normalized_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-03T22:22:38+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
         }
       },
       {
@@ -484,7 +653,7 @@
         "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
         "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
         "normalized_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-        "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+        "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
         "source": "TechCrunch AI",
         "published": "2026-12-03T15:48:02+00:00",
         "importance_hint": 5,
@@ -507,41 +676,41 @@
       },
       {
         "category": "news",
-        "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-        "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-        "normalized_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-        "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-        "source": "TechCrunch AI",
-        "published": "2026-12-03T14:20:33+00:00",
-        "importance_hint": 3,
-        "metadata": {
-          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-        }
-      },
-      {
-        "category": "news",
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "normalized_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "source": "TechCrunch AI",
-        "published": "2026-12-03T02:10:36+00:00",
+        "title": "Silicon Valley, is this your king?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+        "source": "The Verge AI",
+        "published": "2026-12-03T23:15:00+00:00",
         "importance_hint": 4,
         "metadata": {
-          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
         }
       },
       {
         "category": "news",
-        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-        "normalized_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-        "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-        "source": "TechCrunch AI",
-        "published": "2026-12-02T20:46:53+00:00",
-        "importance_hint": 5,
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+        "source": "The Verge AI",
+        "published": "2026-12-03T22:59:14+00:00",
+        "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+        "source": "The Verge AI",
+        "published": "2026-12-03T20:22:46+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
         }
       },
       {
@@ -637,41 +806,28 @@
       },
       {
         "category": "news",
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "normalized_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
-        "source": "The Verge AI",
-        "published": "2026-12-02T19:01:43+00:00",
-        "importance_hint": 5,
+        "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+        "normalized_url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+        "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+        "source": "Wired AI",
+        "published": "2026-12-04T10:30:00+00:00",
+        "importance_hint": 3,
         "metadata": {
-          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
         }
       },
       {
         "category": "news",
-        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-        "normalized_url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-        "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-        "source": "The Verge AI",
-        "published": "2026-12-02T16:00:00+00:00",
+        "title": "Jensen Huang’s Story Keeps Changing",
+        "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+        "normalized_url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+        "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+        "source": "Wired AI",
+        "published": "2026-12-03T22:13:08+00:00",
         "importance_hint": 4,
         "metadata": {
-          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-        }
-      },
-      {
-        "category": "news",
-        "title": "OpenAI just dropped the cost of Dots by $80 a month",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-        "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
-        "source": "The Verge AI",
-        "published": "2026-12-02T14:30:00+00:00",
-        "importance_hint": 5,
-        "metadata": {
-          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
         }
       },
       {
