@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:49:12.341427+08:00",
+  "counts": {
+    "papers": 20,
+    "projects": 0,
+    "news": 26
+  },
+  "items": {
+    "papers": [
+      {
+        "category": "papers",
+        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+        "url": "https://huggingface.co/papers/2612.12697",
+        "normalized_url": "https://huggingface.co/papers/2612.12697",
+        "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. With Dual-Stream Asymmetric Attention, each frame query reads only the time-aligned latent from the dr",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-09T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.12697"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+        "url": "https://huggingface.co/papers/2612.18922",
+        "normalized_url": "https://huggingface.co/papers/2612.18922",
+        "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limita",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18922"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+        "url": "https://huggingface.co/papers/2612.03355",
+        "normalized_url": "https://huggingface.co/papers/2612.03355",
+        "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce Latent",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-02T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.03355"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+        "url": "https://huggingface.co/papers/2612.17323",
+        "normalized_url": "https://huggingface.co/papers/2612.17323",
+        "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for lear",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.17323"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.18769",
+        "normalized_url": "https://huggingface.co/papers/2612.18769",
+        "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18769"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "url": "https://huggingface.co/papers/2612.17741",
+        "normalized_url": "https://huggingface.co/papers/2612.17741",
+        "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, pred",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.17741"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+        "url": "https://huggingface.co/papers/2612.16318",
+        "normalized_url": "https://huggingface.co/papers/2612.16318",
+        "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisiti",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.16318"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+        "url": "https://huggingface.co/papers/2612.18226",
+        "normalized_url": "https://huggingface.co/papers/2612.18226",
+        "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent k",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18226"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+        "url": "https://huggingface.co/papers/2612.16368",
+        "normalized_url": "https://huggingface.co/papers/2612.16368",
+        "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed model makes in its own generations. On-policy self-distillation (OPSD) supervises these generations with a teacher that sees all visual tokens, but its targets can depend on evidence the student no longer has, which can teach the st",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.16368"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+        "url": "https://huggingface.co/papers/2612.14829",
+        "normalized_url": "https://huggingface.co/papers/2612.14829",
+        "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-09T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.14829"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+        "url": "https://huggingface.co/papers/2612.09384",
+        "normalized_url": "https://huggingface.co/papers/2612.09384",
+        "summary": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data flywheel and two-stage training. The flywheel maps industrial workflow stages to software packages ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-06T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.09384"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+        "url": "https://huggingface.co/papers/2612.13193",
+        "normalized_url": "https://huggingface.co/papers/2612.13193",
+        "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training adapts the strategy of a separate copy to each target task, retaining the inherite",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-08T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.13193"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+        "url": "https://huggingface.co/papers/2612.17179",
+        "normalized_url": "https://huggingface.co/papers/2612.17179",
+        "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golden design and coverage, functional checking also requires a diverse population of faulty design varia",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 4,
+        "metadata": {
+          "paper_id": "2612.17179"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+        "url": "https://huggingface.co/papers/2612.16349",
+        "normalized_url": "https://huggingface.co/papers/2612.16349",
+        "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the sp",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.16349"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+        "url": "https://huggingface.co/papers/2612.18943",
+        "normalized_url": "https://huggingface.co/papers/2612.18943",
+        "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editi",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18943"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "url": "https://huggingface.co/papers/2612.17072",
+        "normalized_url": "https://huggingface.co/papers/2612.17072",
+        "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharin",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.17072"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+        "url": "https://huggingface.co/papers/2612.10413",
+        "normalized_url": "https://huggingface.co/papers/2612.10413",
+        "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared super",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-07T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.10413"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+        "url": "https://huggingface.co/papers/2612.17541",
+        "normalized_url": "https://huggingface.co/papers/2612.17541",
+        "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partne",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-10T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.17541"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+        "url": "https://huggingface.co/papers/2612.18631",
+        "normalized_url": "https://huggingface.co/papers/2612.18631",
+        "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained m",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18631"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+        "url": "https://huggingface.co/papers/2612.18985",
+        "normalized_url": "https://huggingface.co/papers/2612.18985",
+        "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes,",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-11T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18985"
+        }
+      }
+    ],
+    "projects": [],
+    "news": [
+      {
+        "category": "news",
+        "title": "2026年度AI十大趋势发布｜量子位智库",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516918.html",
+        "summary": "如何组织智能成为关键命题",
+        "source": "量子位",
+        "published": "2026-12-13T14:40:54+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516805.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516805.html",
+        "summary": "量子计算将以“双指数规律”增长",
+        "source": "量子位",
+        "published": "2026-12-13T14:35:32+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516849.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516849.html",
+        "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+        "source": "量子位",
+        "published": "2026-12-13T06:52:53+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "OpenAI证明π与e代数独立，只用21页",
+        "url": "https://www.qbitai.com/2026/12/516837.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516837.html",
+        "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+        "source": "量子位",
+        "published": "2026-12-13T06:30:06+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516815.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516815.html",
+        "summary": "“AI时代的奈飞正在冉冉升起”",
+        "source": "量子位",
+        "published": "2026-12-13T04:00:17+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+        "url": "https://www.qbitai.com/2026/12/516751.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516751.html",
+        "summary": "数学家已验证",
+        "source": "量子位",
+        "published": "2026-12-13T03:54:26+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+        "url": "https://www.qbitai.com/2026/12/516739.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/516739.html",
+        "summary": "奥特曼：OpenAI彻底回来了",
+        "source": "量子位",
+        "published": "2026-12-13T03:52:06+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "normalized_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-13T21:51:05+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "normalized_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-13T19:33:17+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "normalized_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-13T16:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "normalized_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-13T15:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "normalized_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-12T20:50:56+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "normalized_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-12T18:00:00+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "normalized_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-12T17:27:55+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+        "source": "The Verge AI",
+        "published": "2026-12-12T19:13:02+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "normalized_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+        "source": "The Verge AI",
+        "published": "2026-12-12T17:24:57+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+        "source": "The Verge AI",
+        "published": "2026-12-12T12:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "normalized_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "source": "Wired AI",
+        "published": "2026-12-13T11:30:00+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "normalized_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+        "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+        "source": "Wired AI",
+        "published": "2026-12-12T13:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+        "normalized_url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+        "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "source": "Wired AI",
+        "published": "2026-12-12T10:30:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+        "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+        "normalized_url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+        "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal t",
+        "source": "IEEE Spectrum AI",
+        "published": "2026-12-12T14:00:01+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+        "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+        "normalized_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+        "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-13T13:31:59+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+        "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+        "normalized_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+        "summary": "Community Wisdom 309",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-12T16:54:41+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+        "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+        "normalized_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+        "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-11T19:15:38+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+        "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "normalized_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "summary": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-09T13:02:44+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "The management training you never got",
+        "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+        "normalized_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+        "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-08T14:31:17+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      }
+    ]
+  }
+}
